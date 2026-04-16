@@ -1,0 +1,25 @@
+.headingClr{
+  color: #DF6951;
+}
+.mainHead{
+  font-size: 70px;
+}
+.btN .myBtn {
+  border: 2px solid rgb(255, 174, 0);
+  font-weight: bold;
+ 
+}
+.btN .myBtn1{
+  background: rgb(255, 174, 0);
+  color: white;
+  font-weight: bold;
+}
+.light {
+  background-color: white;
+  color: black;
+}
+
+.dark {
+  background-color: black;
+  color: white;
+}
