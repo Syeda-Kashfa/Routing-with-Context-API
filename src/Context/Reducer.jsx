@@ -11,10 +11,8 @@ export const reducer = (state, action) => {
       return { ...state, darkTheme: !state.darkTheme }
     }
     case "TOGGLE_THEME":
-      return {
-        ...state,
-        theme: state.theme === "dark" ? "light" : "dark"
-      };
+      return {...state, theme:!state.theme}
+      ;
     default: {
      return state
     }

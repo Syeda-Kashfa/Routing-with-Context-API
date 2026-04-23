@@ -23,3 +23,22 @@
   background-color: black;
   color: white;
 }
+.bgClr{
+  background: rgba(255, 174, 0, 0.877);
+}
+.clr{
+  color: white !important;
+  font-weight: bold;
+}
+.myTheme{
+  font-size: 20px;
+  cursor: grab;
+}
+.ftrClr{
+  background: rgba(255, 174, 0, 0.877);
+}
+.myImg img{
+  height: 300px;
+  
+  
+}

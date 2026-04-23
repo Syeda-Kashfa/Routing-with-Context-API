@@ -3,10 +3,11 @@ import Navbarr from '../Components/Navbarr'
 import IMG1 from "../assets/world1.png"
 import IMG2 from '../assets/world2.jpg'
 import IMG3 from '../assets/world3.png'
+import Footerr from '../Components/Footerr'
 
 const About = () => {
   return (
-    <div className='container'>
+    <>
     <Navbarr/>
     <div className="card-group   mt-5">
   <div className="card Clr">
@@ -22,8 +23,8 @@ const About = () => {
    
   </div>
 </div>
-
-    </div>
+<Footerr/>
+    </>
   )
 }
 
